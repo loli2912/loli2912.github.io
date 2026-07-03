@@ -273,6 +273,16 @@ section {
   max-width: 70ch;
 }
 
+.featured-video {
+  display: block;
+  width: 100%;
+  margin-top: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #000;
+  box-shadow: var(--shadow);
+}
+
 /* ============ Project cards ============ */
 .projects-grid {
   display: grid;
