@@ -284,6 +284,8 @@ section {
   border: 1px solid var(--border);
   background: #000;
   box-shadow: var(--shadow);
+  /* clear the sticky navbar when linked to via #demo */
+  scroll-margin-top: 88px;
 }
 
 /* ============ Project cards ============ */
